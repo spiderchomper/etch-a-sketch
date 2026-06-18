@@ -1,0 +1,17 @@
+h1 {
+  display: flex;
+  justify-content: center;
+}
+
+#container {
+  display: flex;
+  justify-content: center;
+  max-width: 80vh;
+  margin: auto;
+  border: 1px solid gray;
+}
+
+#container div {
+  flex: 20 0 auto;
+  aspect-ratio: 1 / 1;
+}
