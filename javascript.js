@@ -28,8 +28,14 @@ function hover() {
   const activeGrid = document.querySelectorAll(".sqr");
   activeGrid.forEach((cell) => {
     cell.addEventListener("mouseenter", (e) => {
-      let toColor = e.target;
+      const toColor = e.target;
+      let opacity = toColor.style.opacity;
       toColor.style.backgroundColor = "black";
+      if (!opacity) {
+        toColor.style.opacity = 0.1;
+      } else {
+        toColor.style.opacity = Number(opacity) + 0.1;
+      }
     });
   });
 }
