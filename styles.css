@@ -15,3 +15,8 @@ h1 {
   flex: 20 0 auto;
   aspect-ratio: 1 / 1;
 }
+
+button {
+  display: flex;
+  margin: auto auto 10px auto;
+}
